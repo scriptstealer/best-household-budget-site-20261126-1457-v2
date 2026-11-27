@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Blueprint — a what-if planner for the Alvarez household</title>
+<meta name="description" content="Budget Blueprint is a what-if household budget planner: shape the monthly plan, test life's surprises, and see the year ahead for Maya and Jordan Alvarez.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M12 32 L20 20 L26 26 L36 12" fill="none" stroke="#ffffff" stroke-width="2.5"/><circle cx="36" cy="12" r="3" fill="none" stroke="#22d3ee" stroke-width="2"/></svg>
+    <div>
+      <h1>Budget Blueprint</h1>
+      <p class="tagline">Draw the plan. Test the surprises. See the year.</p>
+    </div>
+  </div>
+  <div class="household">
+    <p class="hh-name">Maya &amp; Jordan Alvarez</p>
+    <p class="hh-detail">Renters · Daughter Lily, 4 · Take-home <strong id="hh-income-top">$5,400/mo</strong></p>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="Sections">
+  <a href="#/plan" data-route="plan">1 · Plan</a>
+  <a href="#/what-if" data-route="what-if">2 · What-if</a>
+  <a href="#/year" data-route="year">3 · Year ahead</a>
+  <a href="#/goals" data-route="goals">4 · Goals</a>
+</nav>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="foot">
+  <p>Budget Blueprint is a planning sketch for one fictional household — Maya &amp; Jordan Alvarez and Lily, 4.
+  Every figure is invented for the demo and every control on this page works: move a slider, flip a scenario,
+  add money to a goal and the whole year redraws itself. Your plan is saved in this browser only
+  (localStorage) and never leaves your device.</p>
+  <p><button type="button" id="reset-demo">Reset demo data</button>
+  <span class="foot-note">Blueprint no. BB-2026-11 · Drawn to scale: $1 = $1.</span></p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
